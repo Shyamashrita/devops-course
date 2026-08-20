@@ -1,0 +1,5 @@
+echo "==== System Information ===="
+
+echo "User:"
+whoami
+echo
