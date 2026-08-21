@@ -1,0 +1,11 @@
+PWD: pwd stands for Print Working Directory. It immediately outputs the absolute, full path of the folder you are currently navigating inside your terminal.
+LS: ls stands for List Directory Contents. It immediately outputs the names of the files and folders located inside your current working directory.
+MKDIR: mkdir stands for Make Directory. It immediately creates one or multiple new, empty folders in your sytem. 
+CD: cd stands for Change Directory. It immediately moves your terminal focus from your current folder to a different folder in the file system.
+TOUCH: touch command is primarily used to create new, empty files instantly. It can modify the timestamps (access and modification times) of existing files without altering their content.
+CAT: cat command stands for Concatenate. It is most used to read, display, and combine text files directly inside your terminal window.
+CP: cp stands for Copy. It copies files and folders from one location to another, keeping the original file unchanged.
+MV: mv stands for Move. It serves two primary functions: moving files or folders to a different directory, and renaming files or folders.
+RM: rm stands for Remove. It permanently delete files and directories from your system.
+CHMOD +X: chmod +x stands for Change Mode + Execute. It immediately grants executable permissions to a file, turning a plain text file into an executable program that you can run directly from the terminal.
+
