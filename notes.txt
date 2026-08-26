@@ -1,1 +1,2 @@
 I am learning Linux and Devops
+Git is used for version control
